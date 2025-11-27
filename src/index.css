@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: 220 38 38;
+  --color-primary-hover: 185 28 28;
+  --color-primary-light: 254 226 226;
+  --color-primary-dark: 153 27 27;
+}
+
+[data-theme="red"] {
+  --color-primary: 220 38 38;
+  --color-primary-hover: 185 28 28;
+  --color-primary-light: 254 226 226;
+  --color-primary-dark: 153 27 27;
+}
+
+[data-theme="blue"] {
+  --color-primary: 37 99 235;
+  --color-primary-hover: 29 78 216;
+  --color-primary-light: 219 234 254;
+  --color-primary-dark: 30 64 175;
+}
+
+[data-theme="green"] {
+  --color-primary: 22 163 74;
+  --color-primary-hover: 21 128 61;
+  --color-primary-light: 220 252 231;
+  --color-primary-dark: 20 83 45;
+}
+
+[data-theme="purple"] {
+  --color-primary: 147 51 234;
+  --color-primary-hover: 126 34 206;
+  --color-primary-light: 243 232 255;
+  --color-primary-dark: 107 33 168;
+}
+
+[data-theme="orange"] {
+  --color-primary: 234 88 12;
+  --color-primary-hover: 194 65 12;
+  --color-primary-light: 255 237 213;
+  --color-primary-dark: 154 52 18;
+}
+
+[data-theme="pink"] {
+  --color-primary: 219 39 119;
+  --color-primary-hover: 190 24 93;
+  --color-primary-light: 252 231 243;
+  --color-primary-dark: 157 23 77;
+}
+
+[data-theme="teal"] {
+  --color-primary: 13 148 136;
+  --color-primary-hover: 15 118 110;
+  --color-primary-light: 204 251 241;
+  --color-primary-dark: 17 94 89;
+}
+
+[data-theme="indigo"] {
+  --color-primary: 79 70 229;
+  --color-primary-hover: 67 56 202;
+  --color-primary-light: 224 231 255;
+  --color-primary-dark: 55 48 163;
+}
+
+[data-theme="yellow"] {
+  --color-primary: 202 138 4;
+  --color-primary-hover: 161 98 7;
+  --color-primary-light: 254 249 195;
+  --color-primary-dark: 133 77 14;
+}
+
+[data-theme="gray"] {
+  --color-primary: 75 85 99;
+  --color-primary-hover: 55 65 81;
+  --color-primary-light: 243 244 246;
+  --color-primary-dark: 31 41 55;
+}
+
+@layer utilities {
+  .bg-primary {
+    background-color: rgb(var(--color-primary));
+  }
+
+  .bg-primary-hover:hover {
+    background-color: rgb(var(--color-primary-hover));
+  }
+
+  .bg-primary-light {
+    background-color: rgb(var(--color-primary-light));
+  }
+
+  .bg-primary-dark {
+    background-color: rgb(var(--color-primary-dark));
+  }
+
+  .text-primary {
+    color: rgb(var(--color-primary));
+  }
+
+  .text-primary-dark {
+    color: rgb(var(--color-primary-dark));
+  }
+
+  .border-primary {
+    border-color: rgb(var(--color-primary));
+  }
+}
